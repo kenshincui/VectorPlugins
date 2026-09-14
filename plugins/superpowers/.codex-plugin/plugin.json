@@ -1,0 +1,45 @@
+{
+  "name": "superpowers",
+  "version": "6.3.0",
+  "description": "Superpowers 14 项工程技能：需求澄清、实施计划、测试驱动开发、系统调试、代码审查与交付。",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com",
+    "url": "https://github.com/obra"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/kenshincui/VectorPlugins",
+  "license": "MIT",
+  "keywords": [
+    "brainstorming",
+    "subagent-driven-development",
+    "skills",
+    "planning",
+    "tdd",
+    "debugging",
+    "code-review",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Superpowers",
+    "shortDescription": "需求澄清、计划、TDD、调试、审查与交付的 14 项工程技能",
+    "longDescription": "基于官方 v6.3.0 的 Vector 适配包，保留 14 项技能及配套脚本。多代理任务依赖宿主提供相应工具；未提供时使用顺序执行。未启用会话启动钩子，使用时请显式请求 Superpowers 工作流。",
+    "developerName": "Jesse Vincent",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "使用 Superpowers 帮我澄清这个功能的需求。",
+      "使用 Superpowers 系统地排查这个问题。"
+    ],
+    "websiteURL": "https://github.com/obra/superpowers",
+    "brandColor": "#F59E0B",
+    "composerIcon": "./assets/superpowers-small.svg",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

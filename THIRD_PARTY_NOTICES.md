@@ -121,3 +121,16 @@ package. This redistributes skill documents, not the GSAP runtime.
 The skill is retained with trailing whitespace normalized, with the containing folder renamed to match its
 `minimalist-ui` frontmatter name. Vector adds packaging and provenance metadata;
 the original license and copyright notice are included in the plugin.
+
+## Superpowers
+
+- Upstream: https://github.com/obra/superpowers
+- Release: `v6.3.0`
+- Reference revision: `b36e0829c6d0140e93cfef2ca599b1b07d4a7797`
+- License: MIT; original copyright retained in `plugins/superpowers/LICENSE`
+- Local package: `plugins/superpowers`
+
+All 14 upstream skills, supporting resources and icons are packaged with a
+Vector host reference, neutral public wording and explicit foreground startup
+for managed environments. Host-specific startup hooks and extensions are not
+installed. See the package `UPSTREAM.md` for the adaptation inventory.
