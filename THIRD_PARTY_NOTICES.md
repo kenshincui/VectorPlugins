@@ -134,3 +134,17 @@ All 14 upstream skills, supporting resources and icons are packaged with a
 Vector host reference, neutral public wording and explicit foreground startup
 for managed environments. Host-specific startup hooks and extensions are not
 installed. See the package `UPSTREAM.md` for the adaptation inventory.
+
+## UI/UX Pro Max
+
+- Upstream: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Release: `v2.15.0`
+- Reference revision: `eceaaca451febd5d6928f7edde90809ad20d7831`
+- Imported path: `.claude/skills/ui-ux-pro-max`
+- Local package: `plugins/ui-ux-pro-max`
+- License: MIT; Copyright (c) 2024 Next Level Builder
+
+The core skill, references, searchable CSV/JSON data catalog, and runtime
+Python 3 scripts are preserved intact. Development-only test fixtures under
+`scripts/tests/` are omitted from the distributed package. Vector adds catalog,
+plugin manifest, README, license copy and provenance metadata.

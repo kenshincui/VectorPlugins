@@ -1,0 +1,43 @@
+{
+  "name": "ui-ux-pro-max",
+  "version": "2.15.0-vector.1",
+  "description": "本地可检索的 UI/UX 设计情报库：涵盖 80 种风格、194 套行业配色、74 组字体搭配、141 条 UX 规范、25 类图表与 23 种技术栈指南。",
+  "author": {
+    "name": "Next Level Builder / Vector Community",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "repository": "https://github.com/kenshincui/VectorPlugins",
+  "license": "MIT",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "design-system",
+    "color-palette",
+    "typography",
+    "accessibility",
+    "charts"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "UI/UX Pro Max",
+    "shortDescription": "按产品品类检索风格、配色、字体搭配、UX 规范与多技术栈设计系统",
+    "longDescription": "收录 UI/UX Pro Max v2.15.0 核心设计技能及本地可检索数据库，支持按产品类型生成设计系统、导出 W3C/CSS Design Tokens，并按行业检索配色、字体、图表、图标、无障碍与 23 种主流前端和客户端技术栈规范。",
+    "developerName": "Next Level Builder / Vector Community",
+    "category": "Design",
+    "capabilities": [
+      "Design system",
+      "Color & typography",
+      "UX guidelines",
+      "Multi-stack UI"
+    ],
+    "websiteURL": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "defaultPrompt": [
+      "使用 UI/UX Pro Max 为这个产品生成一套完整的设计系统（风格、配色、字体与布局规则）。",
+      "基于当前项目技术栈，用 UI/UX Pro Max 审查页面并提升视觉层级、对比度与交互细节。",
+      "用 UI/UX Pro Max 导出本项目的 CSS / W3C Design Tokens，消除草稿感。"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

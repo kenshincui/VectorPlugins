@@ -24,6 +24,7 @@
 | GSAP Skills | 官方 8 项动画技能：核心 API、时间线、ScrollTrigger、框架集成与性能 | 目标项目按需安装 `gsap`；React 可使用 `@gsap/react` |
 | Minimalist UI | 暖白配色、精细排版、留白、扁平网格与克制动效 | 无强制外部依赖 |
 | Superpowers | 官方 v6.3.0 的 14 项工程技能：需求、计划、TDD、调试、审查与交付 | Git；可视化工具按需使用 Node.js 与 Bash，多代理依赖宿主支持 |
+| UI/UX Pro Max | 本地可检索 UI/UX 设计情报库：80 种风格、194 套行业配色、74 组字体搭配、141 条 UX 规范与 23 种技术栈指南 | Python 3（仅用标准库，无需额外第三方依赖） |
 
 ## 目录约定
 
